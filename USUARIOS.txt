@@ -1,0 +1,53 @@
+╔══════════════════════════════════════════════════════════════╗
+║           🛒 SISTEMA DE MINIMERCADO - USUARIOS             ║
+╚══════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════
+🔴 ADMINISTRADOR
+═══════════════════════════════════════════════════════════════
+Usuario:    admin
+Contraseña: admin123
+
+Acceso:     http://localhost:8000/login
+Dashboard:  http://localhost:8000/admin
+
+Funciones:
+  ✓ Gestión de usuarios, productos, proveedores, clientes
+  ✓ Reportes administrativos
+  ✓ Acceso completo al sistema
+
+═══════════════════════════════════════════════════════════════
+🟢 CAJERO
+═══════════════════════════════════════════════════════════════
+Usuario:    cajero
+Contraseña: cajero123
+
+Dashboard:  http://localhost:8000/caja
+
+Funciones:
+  ✓ Apertura/Cierre de caja
+  ✓ Punto de Venta (POS)
+  ✓ Registro de ventas
+
+═══════════════════════════════════════════════════════════════
+🟡 AUXILIAR
+═══════════════════════════════════════════════════════════════
+Usuario:    auxiliar
+Contraseña: auxiliar123
+
+Dashboard:  http://localhost:8000/auxiliar
+
+Funciones:
+  ✓ Registro de compras a proveedores
+  ✓ Historial de compras
+  ✓ Gestión de inventario
+
+═══════════════════════════════════════════════════════════════
+
+PARA INICIAR EL SERVIDOR:
+
+    1. pip install -r requirements.txt
+    2. python api_main.py
+    3. Abrir http://localhost:8000/login
+
+═══════════════════════════════════════════════════════════════
